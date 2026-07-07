@@ -44,3 +44,5 @@ Inspiring computer enginnering student, learning and making experiences.
 *   📊 **System Evaluation:** Analyzing structural architectural patterns and algorithm performance variations in localized desktop automation tools.
 *   🛠️ **Core Lab Work:** Optimizing computer vision processing pipelines ($O(n)$ optimization via MediaPipe frameworks) for real-time edge computing.
   
+
+
